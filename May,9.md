@@ -8,6 +8,7 @@ knn監督式(supervised classification)
 
 k-means unsupervised classification
 
+MSE(Mean Square Error)
 
 RANSAC減少錯誤的keypoint配對
 
