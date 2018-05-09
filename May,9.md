@@ -1,3 +1,12 @@
 CPS(Cyber-physical system) 網宇實體
 
 同步問題
+
+執行順序
+
+knn監督式(supervised classification)
+
+k-means unsupervised classification
+
+
+RANSAC減少錯誤的keypoint配對
