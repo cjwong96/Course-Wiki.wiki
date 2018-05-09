@@ -10,7 +10,7 @@ k-means unsupervised classification
 
 MSE(Mean Square Error)
 
-RANSAC減少錯誤的keypoint配對
+RANSAC減少錯誤的keypoint配對 可以找直線或是平面
 
 量化指標metric
 
