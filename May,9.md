@@ -10,3 +10,7 @@ k-means unsupervised classification
 
 
 RANSAC減少錯誤的keypoint配對
+
+量化指標metric
+
+如何判斷貼的好不好
